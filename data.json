@@ -18,10 +18,10 @@
     "cad_n5y": -3.59,
     "lt_eps": 14.81,
     "beta_gdp": 2.0,
-    "pe": 27.47,
+    "pe": 27.69,
     "hist_pe": 22.65,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -43,10 +43,10 @@
     "cad_n5y": -3.59,
     "lt_eps": 12.78,
     "beta_gdp": 1.4,
-    "pe": 23.53,
+    "pe": 23.52,
     "hist_pe": 18.47,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -71,7 +71,7 @@
     "pe": 18.29,
     "hist_pe": 14.73,
     "com_profile": "MILD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -96,7 +96,7 @@
     "pe": 19.83,
     "hist_pe": 16.19,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -118,10 +118,10 @@
     "cad_n5y": 2.3,
     "lt_eps": 11.46,
     "beta_gdp": 1.0,
-    "pe": 17.52,
+    "pe": 17.51,
     "hist_pe": 14.18,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -143,10 +143,10 @@
     "cad_n5y": 3.97,
     "lt_eps": 10.78,
     "beta_gdp": 1.0,
-    "pe": 14.88,
+    "pe": 14.97,
     "hist_pe": 14.32,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -168,10 +168,10 @@
     "cad_n5y": 16.41,
     "lt_eps": 4.54,
     "beta_gdp": 1.0,
-    "pe": 17.38,
+    "pe": 17.45,
     "hist_pe": 13.51,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -193,10 +193,10 @@
     "cad_n5y": 2.56,
     "lt_eps": 14.41,
     "beta_gdp": 1.0,
-    "pe": 17.47,
+    "pe": 18.0,
     "hist_pe": 12.15,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -218,10 +218,10 @@
     "cad_n5y": -0.81,
     "lt_eps": 10.19,
     "beta_gdp": 1.0,
-    "pe": 9.2,
+    "pe": 8.98,
     "hist_pe": 12.58,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -243,10 +243,10 @@
     "cad_n5y": -0.81,
     "lt_eps": 15.14,
     "beta_gdp": 1.0,
-    "pe": 12.98,
+    "pe": 12.81,
     "hist_pe": 9.99,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -268,10 +268,10 @@
     "cad_n5y": 16.65,
     "lt_eps": 17.02,
     "beta_gdp": 1.0,
-    "pe": 24.43,
+    "pe": 25.15,
     "hist_pe": 14.29,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -293,10 +293,10 @@
     "cad_n5y": -0.63,
     "lt_eps": 14.56,
     "beta_gdp": 1.4,
-    "pe": 12.11,
+    "pe": 12.0,
     "hist_pe": 13.95,
     "com_profile": "MILD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -318,10 +318,10 @@
     "cad_n5y": 5.43,
     "lt_eps": 18.09,
     "beta_gdp": 1.0,
-    "pe": 10.12,
+    "pe": 10.56,
     "hist_pe": 9.83,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -343,10 +343,10 @@
     "cad_n5y": -2.02,
     "lt_eps": 8.26,
     "beta_gdp": 1.0,
-    "pe": 10.33,
+    "pe": 10.03,
     "hist_pe": 9.45,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -368,10 +368,10 @@
     "cad_n5y": -1.67,
     "lt_eps": 11.23,
     "beta_gdp": 1.0,
-    "pe": 10.49,
+    "pe": 10.55,
     "hist_pe": 10.85,
     "com_profile": "MILD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -393,10 +393,10 @@
     "cad_n5y": -4.69,
     "lt_eps": 10.42,
     "beta_gdp": 1.0,
-    "pe": 12.14,
+    "pe": 12.09,
     "hist_pe": 9.35,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -418,10 +418,10 @@
     "cad_n5y": -1.82,
     "lt_eps": 10.0,
     "beta_gdp": 1.0,
-    "pe": 11.69,
+    "pe": 11.52,
     "hist_pe": 6.19,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -443,10 +443,10 @@
     "cad_n5y": 2.16,
     "lt_eps": 5.54,
     "beta_gdp": 1.0,
-    "pe": 13.51,
+    "pe": 13.73,
     "hist_pe": 13.68,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -468,10 +468,10 @@
     "cad_n5y": -2.06,
     "lt_eps": 18.82,
     "beta_gdp": 1.0,
-    "pe": 12.5,
+    "pe": 12.55,
     "hist_pe": 12.85,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -493,10 +493,10 @@
     "cad_n5y": 0.67,
     "lt_eps": 16.13,
     "beta_gdp": 1.0,
-    "pe": 15.15,
+    "pe": 15.38,
     "hist_pe": 12.15,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -518,10 +518,10 @@
     "cad_n5y": 2.98,
     "lt_eps": 13.54,
     "beta_gdp": 1.0,
-    "pe": 10.72,
+    "pe": 10.63,
     "hist_pe": 11.49,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -543,10 +543,10 @@
     "cad_n5y": -1.64,
     "lt_eps": 17.86,
     "beta_gdp": 1.0,
-    "pe": 23.61,
+    "pe": 23.53,
     "hist_pe": 19.87,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2026-12-02",
+    "pe_asof": "2026-12-03",
     "pe_source": "yahoo:trailingPE"
   }
 ]
