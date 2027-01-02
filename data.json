@@ -21,7 +21,7 @@
     "pe": 24.88,
     "hist_pe": 22.65,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -46,7 +46,7 @@
     "pe": 21.95,
     "hist_pe": 18.47,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -71,7 +71,7 @@
     "pe": 18.42,
     "hist_pe": 14.73,
     "com_profile": "MILD_EXP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -96,7 +96,7 @@
     "pe": 19.24,
     "hist_pe": 16.19,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -121,7 +121,7 @@
     "pe": 16.17,
     "hist_pe": 14.18,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -146,7 +146,7 @@
     "pe": 16.77,
     "hist_pe": 14.32,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -171,7 +171,7 @@
     "pe": 15.05,
     "hist_pe": 13.51,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -196,7 +196,7 @@
     "pe": 16.81,
     "hist_pe": 12.15,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -221,7 +221,7 @@
     "pe": 7.57,
     "hist_pe": 12.58,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -246,7 +246,7 @@
     "pe": 11.07,
     "hist_pe": 9.99,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -271,7 +271,7 @@
     "pe": 17.7,
     "hist_pe": 14.29,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -296,7 +296,7 @@
     "pe": 12.22,
     "hist_pe": 13.95,
     "com_profile": "MILD_EXP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -321,7 +321,7 @@
     "pe": 5.75,
     "hist_pe": 9.83,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -371,7 +371,7 @@
     "pe": 9.99,
     "hist_pe": 10.85,
     "com_profile": "MILD_EXP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -393,10 +393,10 @@
     "cad_n5y": -4.69,
     "lt_eps": 10.42,
     "beta_gdp": 1.0,
-    "pe": 9.49,
+    "pe": 10.83,
     "hist_pe": 9.35,
     "com_profile": "MILD_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -421,7 +421,7 @@
     "pe": 9.47,
     "hist_pe": 6.19,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -446,7 +446,7 @@
     "pe": 12.36,
     "hist_pe": 13.68,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -471,7 +471,7 @@
     "pe": 11.43,
     "hist_pe": 12.85,
     "com_profile": "BROAD_EXP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -493,10 +493,10 @@
     "cad_n5y": 0.67,
     "lt_eps": 16.13,
     "beta_gdp": 1.0,
-    "pe": 14.18,
+    "pe": 14.02,
     "hist_pe": 12.15,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2026-12-30",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -521,7 +521,7 @@
     "pe": 10.97,
     "hist_pe": 11.49,
     "com_profile": "NEUTRAL",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   },
   {
@@ -543,10 +543,10 @@
     "cad_n5y": -1.64,
     "lt_eps": 17.86,
     "beta_gdp": 1.0,
-    "pe": 21.75,
+    "pe": 22.89,
     "hist_pe": 19.87,
     "com_profile": "HEAVY_IMP",
-    "pe_asof": "2027-01-01",
+    "pe_asof": "2027-01-02",
     "pe_source": "yahoo:trailingPE"
   }
 ]
